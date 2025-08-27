@@ -79,6 +79,14 @@ function register_settings() {
 						),
 					),
 				),
+				'password_protection' => array(
+					'type'       => 'object',
+					'properties' => array(
+						'enable' => array(
+							'type' => 'boolean',
+						),
+					),
+				),
 				'query_string'       => array(
 					'type'       => 'object',
 					'properties' => array(
@@ -299,6 +307,9 @@ function register_settings() {
 				'enable' => true,
 			),
 			'metadata'           => array(
+				'enable' => true,
+			),
+			'password_protection' => array(
 				'enable' => true,
 			),
 			'query_string'       => array(

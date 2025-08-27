@@ -47,6 +47,7 @@ class Block_Visibility {
 			include_once BLOCK_VISIBILITY_ABSPATH . 'includes/admin/editor.php';
 			include_once BLOCK_VISIBILITY_ABSPATH . 'includes/admin/settings.php';
 			include_once BLOCK_VISIBILITY_ABSPATH . 'includes/admin/plugin-action-links.php';
+			include_once BLOCK_VISIBILITY_ABSPATH . 'includes/admin/password-hash-handler.php';
 
 			// General utility functions.
 			include_once BLOCK_VISIBILITY_ABSPATH . 'includes/utils/get-asset-file.php';

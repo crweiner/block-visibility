@@ -6,6 +6,7 @@ export { default as EDD } from './edd';
 export { default as HideBlock } from './hide-block';
 export { default as Location } from './location';
 export { default as Metadata } from './metadata';
+export { default as PasswordProtection } from './password-protection';
 export { default as QueryString } from './query-string';
 export { default as ReferralSource } from './referral-source';
 export { default as UrlPath } from './url-path';

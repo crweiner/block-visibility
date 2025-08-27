@@ -23,6 +23,7 @@ import {
 	HideBlock,
 	Location,
 	Metadata,
+	PasswordProtection,
 	QueryString,
 	ReferralSource,
 	ScreenSize,
@@ -96,6 +97,7 @@ export default function ControlsPanel( props ) {
 			<DateTime setControlAtts={ setControlAtts } { ...props } />
 			<Location setControlAtts={ setControlAtts } { ...props } />
 			<Metadata setControlAtts={ setControlAtts } { ...props } />
+			<PasswordProtection setControlAtts={ setControlAtts } { ...props } />
 			<QueryString setControlAtts={ setControlAtts } { ...props } />
 			<ReferralSource setControlAtts={ setControlAtts } { ...props } />
 			<ScreenSize setControlAtts={ setControlAtts } { ...props } />
